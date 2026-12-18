@@ -1,0 +1,39 @@
+:root {
+  --ink: #0c0f18;
+  --ink-2: #141826;
+  --navy: #1f305d;
+  --sand: #bcb597;
+  --paper: #f2f2ef;
+  --paper-2: #e7e7e2;
+  --text: #1a2036;
+  --muted: #4a5068;
+  --on-dark: #f2f1ec;
+  --on-dark-muted: #b9bccb;
+  --line-dark: #2a3042;
+  --line-light: #cfd0d6;
+
+  --line-field: #5d6378;
+
+  --serif: 'Baskervville', 'Libre Baskerville', Georgia, serif;
+  --sans: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --t-display: clamp(4.25rem, 13.4vw, 15rem);
+  --t-h1: clamp(3rem, 6.2vw, 5.75rem);
+  --t-h2: clamp(2.25rem, 4.2vw, 3.75rem);
+  --t-h3: clamp(1.5rem, 2.1vw, 1.875rem);
+  --t-body: 1.0625rem;
+  --t-sm: 0.875rem;
+
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2.5rem;
+  --s-5: 4rem;
+  --s-6: clamp(5rem, 9vw, 8.5rem);
+
+  --wrap: 1320px;
+  --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
+  --radius: 2px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --header-h: 76px;
+}
